@@ -1,0 +1,60 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Local logs and generated experiment outputs
+logs/*
+!logs/.gitkeep
+*.log
+*.out
+*.err
+
+# ROS bags and recorded data
+*.bag
+*.bag.active
+*.db3
+*.mcap
+rosbag2_*/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# C/C++ artifacts
+*.o
+*.so
+*.a
+*.d
+
+# CMake artifacts
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Coverage and test reports
+coverage/
+htmlcov/
+*.gcda
+*.gcno
+*.lcov
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Local environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*

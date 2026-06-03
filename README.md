@@ -19,7 +19,7 @@ The Obsidian Vault remains the knowledge and reasoning layer. This repository is
 - `docs/` - Repository-facing implementation notes.
 - `scripts/` - Helper scripts for setup, experiments, and maintenance.
 
-## First Target Experiment
+## First Milestone
 
 Minimal Modular Execution Loop:
 
@@ -29,3 +29,5 @@ Minimal Modular Execution Loop:
 - scenario runner
 - event logger
 - success, invalid request, cancellation, timeout, and adapter unavailable cases
+
+See `docs/roadmap.md` for the implementation roadmap.
